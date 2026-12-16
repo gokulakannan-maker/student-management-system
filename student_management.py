@@ -1,8 +1,5 @@
 
-# Student Management System
-
 student_info = {}
-
 options = [
     "Add Student",
     "View All Students",
@@ -11,9 +8,6 @@ options = [
     "Delete Student",
     "Exit"
 ]
-
-
-# Get a valid integer from the user
 def get_integer(prompt, minimum=None, maximum=None):
     while True:
         try:
@@ -31,9 +25,6 @@ def get_integer(prompt, minimum=None, maximum=None):
 
         except ValueError:
             print("Invalid input! Please enter a whole number.")
-
-
-# Get a non-empty name
 def get_name():
     while True:
         name = input("Enter Name: ").strip()
@@ -42,9 +33,6 @@ def get_name():
             return name
 
         print("Name cannot be empty. Please try again.")
-
-
-# Add a student
 def add_student(std_id, name, age, marks):
 
     if std_id in student_info:
@@ -59,8 +47,6 @@ def add_student(std_id, name, age, marks):
 
     print("Student added successfully!")
 
-
-# View all students
 def view_all_students():
 
     if not student_info:
@@ -78,8 +64,6 @@ def view_all_students():
         print("Age:", details["age"])
         print("Marks:", details["marks"])
 
-
-# Search for a student
 def search_student(std_id):
 
     if std_id in student_info:
@@ -95,8 +79,6 @@ def search_student(std_id):
     else:
         print("Student not found!")
 
-
-# Update student details
 def update_student(std_id, name, age, marks):
 
     if std_id in student_info:
@@ -110,8 +92,6 @@ def update_student(std_id, name, age, marks):
     else:
         print("Student not found!")
 
-
-# Delete a student
 def delete_student(std_id):
 
     if std_id in student_info:
@@ -123,8 +103,6 @@ def delete_student(std_id):
     else:
         print("Student not found!")
 
-
-# Main program
 while True:
 
     print("\n" + "=" * 40)
